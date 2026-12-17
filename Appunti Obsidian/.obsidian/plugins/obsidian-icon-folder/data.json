@@ -1,0 +1,110 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "twemoji",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "📂",
+      "📁",
+      "LiFolders",
+      "1️⃣",
+      "2️⃣"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": true,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "2 ANNO/Algoritmi": "📁",
+  "2 ANNO/Algoritmi/Screen e esercizi": "📁",
+  "2 ANNO": "📁",
+  "3 ANNO": "📁",
+  "UNIPG.md": {
+    "iconName": "LiFile",
+    "iconColor": "#00ccff"
+  },
+  "3 ANNO/1 Semestre/Architettura Reti e internet": "📁",
+  "3 ANNO/1 Semestre/Architettura Reti e internet/Modulo 1 Gervasi": "📁",
+  "3 ANNO/1 Semestre/Architettura Reti e internet/Modulo 2 Perri": "📁",
+  "3 ANNO/1 Semestre/Architettura Reti e internet/Modulo 1 Gervasi/File e screen": {
+    "iconName": "LiFile",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Architettura Reti e internet/Modulo 2 Perri/Screen e file": {
+    "iconName": "LiFile",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Architettura Reti e internet/Modulo 1 Gervasi/File e screen/File": "LiFolderPlus",
+  "3 ANNO/1 Semestre/Architettura Reti e internet/Modulo 2 Perri/Screen e file/File": "LiFolderPlus",
+  "3 ANNO/1 Semestre/Basi di dati": "📁",
+  "3 ANNO/1 Semestre/Basi di dati/1 esonero": {
+    "iconName": "LiTriangleAlert",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Basi di dati/1. Introduzione alle BD e Utenti di BD.md": "1️⃣",
+  "3 ANNO/1 Semestre/Basi di dati/2 esonero": {
+    "iconName": "LiTriangleAlert",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Basi di dati/10. Il Modello Entità-Relazione (E-R) e la Progettazione Concettuale.md": "2️⃣",
+  "3 ANNO/1 Semestre/Basi di dati/Laboratorio": "📁",
+  "3 ANNO/1 Semestre/Basi di dati/Screen e file": {
+    "iconName": "LiFile",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Basi di dati/Screen e file/File": "LiFolderPlus",
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale": "📁",
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/1 ESONERO": {
+    "iconName": "LiTriangleAlert",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/1. Introduzione.md": "1️⃣",
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/6. Introduzione al Machine Learning – Concetti fondamentali, tipologie di apprendimento e applicazioni.md": "2️⃣",
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/Libro": {
+    "iconName": "LiBook",
+    "iconColor": "#59ff00"
+  },
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/Screen e file": {
+    "iconName": "LiFile",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/1 ESONERO/0. RISPOSTE A DOMANDE UTILI.md": "LiPin",
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/Screen e file/PARTE 1": "LiFolderPlus",
+  "3 ANNO/1 Semestre/Introduzione all'intelligenza articifiale/Screen e file/PARTE 2": "LiFolderPlus",
+  "3 ANNO/1 Semestre/Introduzione sicurezza informatica": "📁",
+  "3 ANNO/1 Semestre/Introduzione sicurezza informatica/Ripasso reti": {
+    "iconName": "LiFolder",
+    "iconColor": "#37ff00"
+  },
+  "3 ANNO/1 Semestre/Introduzione sicurezza informatica/Screen e file": {
+    "iconName": "LiFile",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre/Introduzione sicurezza informatica/Tutor": "LiFolder",
+  "3 ANNO/1 Semestre/Introduzione sicurezza informatica/Screen e file/Reti": "LiFolderPlus",
+  "3 ANNO/1 Semestre/Programmazione web e mobile": "📁",
+  "3 ANNO/1 Semestre/Programmazione web e mobile/Screen e file": {
+    "iconName": "LiFile",
+    "iconColor": "#ff0000"
+  },
+  "3 ANNO/1 Semestre": "📂"
+}
